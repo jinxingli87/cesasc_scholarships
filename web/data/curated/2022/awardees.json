@@ -1,0 +1,107 @@
+[
+  {
+    "program": "cesasc",
+    "year": 2022,
+    "name": "Fan Yang",
+    "nameZh": "杨帆",
+    "level": "Ph.D. candidate",
+    "affiliation": "Environmental Engineering, University of California, Los",
+    "bio": "Angeles Received B.S. degree in North China Electric Power University. Fan is a current Ph.D. candidate at UCLA. As a student research assistant, Fan works closely with experts in Environmental Engineering field and is responsible for one NSF project. During his spare time, Fan is learning some financial knowledge and strategic management skills and is interested in PE/VC field and strategic consulting.",
+    "source": "CESASC_2022_60th_Journal_(Website-Version).pdf",
+    "id": "cesasc-2022-fan-yang",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2022,
+    "name": "Fan Zhao",
+    "nameZh": "赵凡",
+    "level": "PhD candidate",
+    "affiliation": "Epidemiology, University of California, Los Angeles",
+    "bio": "Received her bachelor's degree of Medicine from Sichuan University. She also worked as College Academic Mentor in UCLA. She is passionate about health disparity and health policy research. Currently, she focuses on obesity disparities and soda tax.",
+    "source": "CESASC_2022_60th_Journal_(Website-Version).pdf",
+    "id": "cesasc-2022-fan-zhao",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2022,
+    "name": "Hanxiang Wu",
+    "nameZh": "吴瀚翔",
+    "level": "Ph.D. Student",
+    "affiliation": "Materials Science and Engineering, University of California,",
+    "bio": "Los Angeles",
+    "source": "CESASC_2022_60th_Journal_(Website-Version).pdf",
+    "id": "cesasc-2022-hanxiang-wu",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2022,
+    "name": "Kingsley Wu",
+    "nameZh": "吴浩宇",
+    "level": "Ph.D. Student",
+    "affiliation": "Chemistry, University of California, Riverside",
+    "source": "CESASC_2022_60th_Journal_(Website-Version).pdf",
+    "id": "cesasc-2022-kingsley-wu",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2022,
+    "name": "Kyla Yu-Swanson",
+    "nameZh": "余琪",
+    "level": "Undergraduate Student",
+    "affiliation": "Computer Science, California Institute of Technology",
+    "source": "CESASC_2022_60th_Journal_(Website-Version).pdf",
+    "id": "cesasc-2022-kyla-yu-swanson",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2022,
+    "name": "Rongxiang Su",
+    "nameZh": "苏荣祥",
+    "level": "PhD Student",
+    "affiliation": "Geography, University of California, Santa Barbara",
+    "bio": "Received B.S. degree in Geographic Information System from Hefei University of Technology and M.S. in Cartography and GIS from Wuhan University. His research focuses on understanding human mobility and interaction patterns and travel behavior in space and time using big movement data and travel survey.",
+    "source": "CESASC_2022_60th_Journal_(Website-Version).pdf",
+    "id": "cesasc-2022-rongxiang-su",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2022,
+    "name": "Weiyue Kan",
+    "nameZh": "阚玮玥",
+    "level": "Ph.D. candidate",
+    "affiliation": "History, University of California, San Diego",
+    "bio": "Received B.A. and M.S. degree in history from Nankai University. Her research interests include late imperial Chinese history, social history, gender history, and medical history. CESASC 60thAnniversary Special Edition Journal Page 33",
+    "source": "CESASC_2022_60th_Journal_(Website-Version).pdf",
+    "id": "cesasc-2022-weiyue-kan",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2022,
+    "name": "Wenzhong Yan",
+    "nameZh": "颜文忠",
+    "level": "Ph.D. candidate",
+    "affiliation": "Mechanical Engineering, University of California, Los Angeles",
+    "bio": "Received his B.S. and M.S. degrees with honors from Beihang University. His research interests center on origami and soft robotics, as well as physical intelligence, particle jamming, and computational fabrication. After finishing his Ph.D. study, he plans to find a faculty position to continue working on impactful research.",
+    "source": "CESASC_2022_60th_Journal_(Website-Version).pdf",
+    "id": "cesasc-2022-wenzhong-yan",
+    "needsReview": true
+  },
+  {
+    "program": "lisa-lu",
+    "year": 2022,
+    "name": "Jiawen Han",
+    "nameZh": "韩嘉文",
+    "level": "M.F.A. Candidate",
+    "affiliation": "UCLA School of Theater, Film, and Television",
+    "bio": "Jiawen Han is an award-winning director who is currently completing her MFA in Directing at the prestigious UCLA graduate film school. She is a passionate female storyteller who has nuanced observations of mundane life and gentle commentary on family stories. Her goal as a filmmaker is to bring awareness to unaddressed social issues through her films; to connect and inspire the audience to self-reflection and realization; to make this world a better place.",
+    "source": "extracted/2022/lisa-lu-awardees.txt",
+    "needsReview": true
+  }
+]

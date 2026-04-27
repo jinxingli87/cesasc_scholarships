@@ -1,0 +1,120 @@
+[
+  {
+    "program": "cesasc",
+    "year": 2018,
+    "name": "Jiacheng Yang",
+    "nameZh": "杨嘉诚",
+    "level": "Ph.D. student",
+    "affiliation": "Chemical and Environmental Engineering, UCR",
+    "bio": "Received B.S. degree in Chemistry from East China Institute of Technology. His research focuses on advance fuel composition, after treatment technologies, and engine designs to reduce combustion emissions from small engines, vehicles, and large ocean-going vessels.",
+    "source": "CESASC_2018_Journal.pdf",
+    "id": "cesasc-2018-jiacheng-yang",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2018,
+    "name": "Tianhao Le",
+    "nameZh": "乐天昊",
+    "level": "Ph.D. student",
+    "affiliation": "Environmental Science and Engineering, Caltech",
+    "bio": "Received bachelor's degrees in Physics and minor in Statistical Mathematics from Peking University. His principal research interests are the transmission of radiation through planetary atmospheres and what role clouds play in atmosphere",
+    "source": "CESASC_2018_Journal.pdf",
+    "id": "cesasc-2018-tianhao-le",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2018,
+    "name": "Wei-Cheng Hung",
+    "nameZh": "洪偉程",
+    "level": "Ph.D. student",
+    "affiliation": "Civil and Environmental Engineering, UCLA",
+    "bio": "Obtained a dual bachelor's degree in Chemical Engineering and Geography from National Taiwan University. His research interests include heavy metal pollution and its co-selection effect on the dissemination of antibiotic resistance genes in environmental compartments.",
+    "source": "CESASC_2018_Journal.pdf",
+    "id": "cesasc-2018-wei-cheng-hung",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2018,
+    "name": "Xurong Li",
+    "nameZh": "李绪荣",
+    "level": "Ph.D. student",
+    "affiliation": "Electrical Engineering, UCLA",
+    "bio": "Received his bachelor's degree in Microelectronics from Peking University in 2016. His research interests lie in photoconductive terahertz sources and terahertz applications in wireless communication, medical imaging, security screening and chemical identification.",
+    "source": "CESASC_2018_Journal.pdf",
+    "id": "cesasc-2018-xurong-li",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2018,
+    "name": "Yang Deng",
+    "nameZh": "邓杨",
+    "level": "M.S. student",
+    "affiliation": "Civil Engineering, USC",
+    "source": "CESASC_2018_Journal.pdf",
+    "id": "cesasc-2018-yang-deng",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2018,
+    "name": "Yen-Ju Lin",
+    "nameZh": "林彥如",
+    "level": "Ph.D. student",
+    "affiliation": "Electrical Engineering, UCLA",
+    "bio": "Received both B.S and M.S. degrees in electrical engineering from National Taiwan University. She is currently working on a scanning terahertz nanoscopy system for label-free biological studies, which can accelerate progress in biophysics and nanomedicine. 56th 30 CESASC Anniversary Journal",
+    "source": "CESASC_2018_Journal.pdf",
+    "id": "cesasc-2018-yen-ju-lin",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2018,
+    "name": "Yinwen Cao",
+    "nameZh": "曹寅文",
+    "level": "Ph.D. student",
+    "affiliation": "Electrical Engineering, USC",
+    "bio": "Received both Bachelor and Master degrees from Beijing University of Posts and Telecommunications. Current research focus is ultra-fast digital/optical signal processing and channel (de)multiplexing for high-capacity data communication systems.",
+    "source": "CESASC_2018_Journal.pdf",
+    "id": "cesasc-2018-yinwen-cao",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2018,
+    "name": "Yuan Zhu",
+    "nameZh": "祝媛",
+    "level": "Ph.D. student",
+    "affiliation": "Chemical and Biomolecular Engineering, UCLA",
+    "bio": "Pursuing a bachelor's degree in Chemical and Biomolecular Engineering in UCLA.",
+    "source": "CESASC_2018_Journal.pdf",
+    "id": "cesasc-2018-yuan-zhu",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2018,
+    "name": "Yuanlong Huang",
+    "nameZh": "黄元龙",
+    "level": "Ph.D. student",
+    "affiliation": "Environmental Science and Engineering, Caltech",
+    "source": "CESASC_2018_Journal.pdf",
+    "id": "cesasc-2018-yuanlong-huang",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2018,
+    "name": "Yusi Xu",
+    "nameZh": "许宇司",
+    "level": "Ph.D. student",
+    "affiliation": "Communication, USC",
+    "bio": "Received double B.A. with the highest honor in Journalism and in International Relations from Peking University. Her research focuses on the potential of social media in addressing health disparities and social change among marginalized population, especially ethnic minorities.",
+    "source": "CESASC_2018_Journal.pdf",
+    "id": "cesasc-2018-yusi-xu",
+    "needsReview": true
+  }
+]

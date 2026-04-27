@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #fbfbfd;
+  --foreground: #0f1530;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-feature-settings: "ss01", "cv11";
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-6 lg:px-8;
+  }
+  .surface-card {
+    @apply rounded-2xl border border-ink-100 bg-white shadow-soft;
+  }
+  .prose-card h2 {
+    @apply text-2xl font-serif tracking-tight text-ink-900 mb-3;
+  }
+  .prose-card p {
+    @apply text-ink-700 leading-relaxed mb-4;
+  }
+  .prose-card a {
+    @apply text-crimson-700 underline-offset-4 hover:underline;
+  }
+  .prose-card ul {
+    @apply list-disc pl-6 text-ink-700 leading-relaxed mb-4 space-y-1;
+  }
+}

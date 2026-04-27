@@ -1,0 +1,60 @@
+[
+  {
+    "program": "cesasc",
+    "name": "Chengxin Zhai",
+    "years": [
+      2024
+    ],
+    "id": "cesasc-chengxin-zhai",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Jinxing Li",
+    "years": [
+      2024
+    ],
+    "id": "cesasc-jinxing-li",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Jonathan H. Jiang",
+    "role": "Ph.D.",
+    "years": [
+      2024
+    ],
+    "id": "cesasc-jonathan-h-jiang",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Nancy Huang",
+    "role": "M.S.",
+    "years": [
+      2024
+    ],
+    "id": "cesasc-nancy-huang",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Ying Zhan",
+    "role": "Ph.D.",
+    "years": [
+      2024
+    ],
+    "id": "cesasc-ying-zhan",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Yiwei Lu",
+    "role": "M.A. Kay Niuyue Zhang, M.A.",
+    "years": [
+      2024
+    ],
+    "id": "cesasc-yiwei-lu",
+    "needsReview": true
+  }
+]

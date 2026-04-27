@@ -1,0 +1,242 @@
+[
+  {
+    "program": "cesasc",
+    "year": 2023,
+    "name": "Audrey Qian",
+    "nameZh": "钱怡琳",
+    "level": "Sophomore",
+    "affiliation": "Microbiology, Immunology, and Molecular Genetics, UCLA",
+    "bio": "Undergraduate sophomore studying Microbiology and Immunology. She is also an",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "cesasc-2023-audrey-qian",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2023,
+    "name": "Bowen Wang",
+    "nameZh": "王博文",
+    "level": "Junior year undergraduate student",
+    "affiliation": "UCLA",
+    "bio": "His majors are in Climate Science and Geography. He has a wide interest in both physical and social impacts of anthropogenic climate change, particularly in droughts, floods, and wildfires in the Western US and tropical cyclones.",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "cesasc-2023-bowen-wang",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2023,
+    "name": "Canran Wang",
+    "nameZh": "王粲然",
+    "level": "Ph.D. Student",
+    "affiliation": "Medical Engineering, Caltech",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "cesasc-2023-canran-wang",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2023,
+    "name": "Crystal Li",
+    "nameZh": "李宜轩",
+    "level": "Undergraduate Student",
+    "affiliation": "Statistics and Data Science, Tech Management Program,",
+    "bio": "Minor Music, UCSB Crystal is a UCSB senior studying data science, music, and tech management. She did data intern at Byte Dance, Ping'an Bank, Kuaishou Tech, LaLa move, etc. She also founded two startups in web3 and biotech ecommerce platforms. 61st Page | 25 CESASC Anniversary Journal",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "cesasc-2023-crystal-li",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2023,
+    "name": "Huan Wu",
+    "nameZh": "伍环",
+    "level": "Ph.D. Candidate",
+    "affiliation": "Aerospace Engineering, UCLA",
+    "bio": "Received his B.S. degree from Harbin Institute of Technology. His research focuses on electron and phonon transport physics, the development of first-principle computational tools, high-performance materials for thermal applications, as well as innovations in sustainable energy technologies, including thermal management, solar energy harvesting, and thermoelectric energy conversion.",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "cesasc-2023-huan-wu",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2023,
+    "name": "Jiani Yang",
+    "nameZh": "杨佳妮",
+    "level": "Ph.D. Student",
+    "affiliation": "Environmental Science and Engineering, Caltech",
+    "bio": "Jiani's research focuses on the microphysics and chemistry of aerosols and greenhouse gases (GHGs) on earth and exoplanets. In her free time, she enjoys walking her dog and hiking. 61st Page | 24 CESASC Anniversary Journal",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "cesasc-2023-jiani-yang",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2023,
+    "name": "Pan Lu",
+    "nameZh": "鲁盼",
+    "level": "Ph.D. Candidate",
+    "affiliation": "Computer Science, UCLA",
+    "bio": "Received B.S. degree in Electrical Engineering from Beijing Institute of Technology and M.S. degree in Computer Science from Tsinghua University. His research interests include natural language processing and machine learning. His long-term research goal is to build machines that can reason like human and collaborate with human.",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "cesasc-2023-pan-lu",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2023,
+    "name": "Xinhong Chen",
+    "nameZh": "陈欣泓",
+    "level": "Ph.D. Candidate",
+    "affiliation": "Neurobiology and Neuroscience, Caltech",
+    "bio": "Received his B.S. degree in Biotechnology from Tongji University. His research interests lie in neuroscience and bioengineering. His thesis work focuses on developing novel methods for delivering therapeutic cargo to the nervous system and inventing new strategies for treating neurological diseases that are traditionally hard to target.",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "cesasc-2023-xinhong-chen",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2023,
+    "name": "Yang Luo",
+    "nameZh": "罗阳",
+    "level": "Ph.D. Student",
+    "affiliation": "Material Science and Engineering, UCLA",
+    "bio": "Received his bachelor's degree in applied physics from Northeastern University (2019) and master's degree in electrical engineering from Tsinghua University (2022). Now he is a Ph.D. candidate in Materials Science and Engineering Department at University of California, Los Angeles. His current research interests include reconfigurable surfaces and flexible haptics.",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "cesasc-2023-yang-luo",
+    "needsReview": true
+  },
+  {
+    "program": "lisa-lu",
+    "year": 2023,
+    "name": "Jinsui Song",
+    "nameZh": "宋金穗",
+    "level": "M.F.A. Candidate",
+    "affiliation": "School of Theater, Film, and Television, UCLA",
+    "bio": "Ms. Jinsui Song is a writer/director based in LA. She obtained her bachelor's degree in Screenwriting from Beijing Film Academy. Her graduate thesis Something Blue, supported by the Panavision New Filmmaker Program, is currently in post-production. Her film endeavor is to explore the lives of Asian/Asian-American women and the many facets of their womanhood.",
+    "source": "extracted/2023/lisa-lu-awardees.txt",
+    "needsReview": true
+  },
+  {
+    "program": "lisa-lu",
+    "year": 2023,
+    "name": "Xin Jiang",
+    "nameZh": "姜欣",
+    "level": "M.F.A. Candidate",
+    "affiliation": "School of Cinema, San Francisco State University",
+    "bio": "Xin Jiang is a promising writer and director who is currently pursuing an MFA degree in Cinema at San Francisco State University. With previous experience in screenwriting, Xin is dedicated to showcasing Asian and Asian queer stories in his films. He advocates for his Chinese compatriots and calls for greater cohesion within the Asian American community.",
+    "source": "extracted/2023/lisa-lu-awardees.txt",
+    "needsReview": true
+  },
+  {
+    "program": "lisa-lu",
+    "year": 2023,
+    "name": "Yaxing Lin",
+    "nameZh": "林亚星",
+    "level": "M.F.A. Candidate",
+    "affiliation": "Film and TV Production, USC",
+    "bio": "Yaxing Lin, a director and producer, studies Film and TV Production at USC. Her short films, which focus on underrepresented communities and issues, have been recognized at prestigious events such as the DGA Student Awards and Outfest Film Festival. Yaxing's career goal is to create stories that espouse female aesthetics, perspectives, and values, specifically from the Asian female perspective. She aims to improve the representation of Asian women in the film industry and increase the Asian F-Rate.",
+    "source": "extracted/2023/lisa-lu-awardees.txt",
+    "needsReview": true
+  },
+  {
+    "program": "lisa-lu",
+    "year": 2023,
+    "name": "Zhongyu Wang",
+    "nameZh": "王中钰",
+    "alias": "Robin",
+    "level": "M.F.A. Candidate",
+    "affiliation": "School of Cinematic Arts, USC",
+    "bio": "Zhongyu (Robin) Wang is a Student Emmys-nominated film director and producer from the University of Southern California. Wang has brought his films to over a hundred international film festivals worldwide and is recognized for his coming-of-age Asian-themed dramas exploring the meaning of \"home\" and \"homelessness\" against the massive Asian diaspora.",
+    "source": "extracted/2023/lisa-lu-awardees.txt",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "year": 2023,
+    "name": "Isabella Jew",
+    "level": "8th grade, Venado Middle",
+    "affiliation": "School, Irvine, CA",
+    "bio": "Essay: A Brief Introduction of Humanity",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "steam-2023-isabella-jew",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "year": 2023,
+    "name": "Isabella Jew Yanru Su",
+    "level": "Ma",
+    "affiliation": "61st Page | 29",
+    "bio": "CESASC Anniversary Journal Contest Committee",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "steam-2023-isabella-jew-yanru-su",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "year": 2023,
+    "name": "Jasmine Guo",
+    "level": "2nd grade, Renascence School International, Costa Mesa, CA",
+    "affiliation": "Essay: Hi Aliens!",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "steam-2023-jasmine-guo",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "year": 2023,
+    "name": "Jinxing Li",
+    "level": "Ph.D. Nancy Huang (黃楠), MS",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "steam-2023-jinxing-li",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "year": 2023,
+    "name": "Jonathan H. Jiang",
+    "level": "Ph.D.",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "steam-2023-jonathan-h-jiang",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "year": 2023,
+    "name": "Kyle Kao",
+    "level": "8th grade, Anderson Kao, 6th grade, First Avenue Middle School, Arcadia, CA",
+    "affiliation": "Essay: Dear Alien Friends.",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "steam-2023-kyle-kao",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "year": 2023,
+    "name": "Lilian Guo",
+    "level": "4th grade, Santiago Hills Elementary, Irvine, CA",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "steam-2023-lilian-guo",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "year": 2023,
+    "name": "Yanru Su",
+    "level": "8th grade, Day Creek Middle School, Rancho Cucamonga, CA",
+    "affiliation": "Essay: Hello! Can You See Me?",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "steam-2023-yanru-su",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "year": 2023,
+    "name": "Ying Zhan",
+    "level": "Ph.D. Liping Yan (顏利平), Ph.D.",
+    "source": "CESASC_2023_Journal_v40.pdf",
+    "id": "steam-2023-ying-zhan",
+    "needsReview": true
+  }
+]

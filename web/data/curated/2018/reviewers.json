@@ -1,0 +1,78 @@
+[
+  {
+    "program": "cesasc",
+    "name": "Arcadia High School",
+    "years": [
+      2018
+    ],
+    "id": "cesasc-arcadia-high-school",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Diamond Bar High School",
+    "years": [
+      2018
+    ],
+    "id": "cesasc-diamond-bar-high-school",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Lei Xu",
+    "role": "Ph.D.",
+    "years": [
+      2018
+    ],
+    "id": "cesasc-lei-xu",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Richardson Middle School",
+    "years": [
+      2018
+    ],
+    "id": "cesasc-richardson-middle-school",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Wensheng Zhou",
+    "role": "Ph.D. is Managing Director of SIP-UCLA Institute for",
+    "years": [
+      2018
+    ],
+    "id": "cesasc-wensheng-zhou",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Xiwu Cao",
+    "role": "is currently a senior technical specialist in the information and",
+    "years": [
+      2018
+    ],
+    "id": "cesasc-xiwu-cao",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Yu Gu",
+    "role": "Ph.D. (Chair) John Chou, Ph.D.",
+    "years": [
+      2018
+    ],
+    "id": "cesasc-yu-gu",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Zhonghe Wu",
+    "years": [
+      2018
+    ],
+    "id": "cesasc-zhonghe-wu",
+    "needsReview": true
+  }
+]

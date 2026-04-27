@@ -1,0 +1,698 @@
+[
+  {
+    "program": "cesasc",
+    "year": 2026,
+    "name": "Alice Feng",
+    "nameZh": "冯宇致",
+    "level": "Undergraduate",
+    "affiliation": "Molecular and Cellular Biology, Applied Mathematics, Harvard University",
+    "field": "Molecular and Cellular Biology",
+    "category": "General Shann Tzyy Kao and Dr. Wei H. Kao Memorial Scholarship",
+    "bio": "Alice is a senior at Harvard studying Molecular and Cellular Biology and Applied Mathematics. She researches lung cancer genomics, focusing on tumor suppressor genes, and supports cancer and geriatric patients. She enjoys figure skating, Chinese dance, and volunteering.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/cesasc/2026/alice-feng.jpg"
+  },
+  {
+    "program": "cesasc",
+    "year": 2026,
+    "name": "Dongfang Cheng",
+    "nameZh": "程东方",
+    "level": "Ph.D. Candidate",
+    "affiliation": "Chemical and Biomolecular Engineering, UCLA",
+    "field": "Chemical and Biomolecular Engineering",
+    "category": "William (Bill) Chang Memorial Scholarship",
+    "bio": "His work uses quantum chemistry and machine learning to study electrochemical interfaces and electrocatalysis. He earned his B.E. from Nanjing Tech University and his M.S. from Tianjin University. With over 30 publications and an h-index above 25, he has received multiple awards.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/cesasc/2026/dongfang-cheng.jpg"
+  },
+  {
+    "program": "cesasc",
+    "year": 2026,
+    "name": "Zida Wu",
+    "nameZh": "武子达",
+    "level": "Ph.D. Candidate",
+    "affiliation": "Electrical and Computer Engineering, UCLA",
+    "field": "Electrical and Computer Engineering",
+    "category": "General Shann Tzyy Kao and Dr. Wei H. Kao Memorial Scholarship",
+    "bio": "Zida received his bachelor's degree from Xidian University and his master's degree from Shanghai Jiao Tong University. His research interests include reinforcement learning, robotics, and multi-agent systems.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/cesasc/2026/zida-wu.jpg"
+  },
+  {
+    "program": "cesasc",
+    "year": 2026,
+    "name": "Yixuan Wang",
+    "nameZh": "王逸轩",
+    "level": "Ph.D. Candidate",
+    "affiliation": "Caltech",
+    "field": "Applied Mathematics",
+    "category": "Anna and John J. Sie Foundation Scholarship",
+    "bio": "Yixuan Wang is a PhD candidate in applied math at Caltech. He received top awards at Peking University and represented China at the IMO. His research develops mathematical methods inspired by computation and machine learning, including work on Kolmogorov-Arnold Networks, motivated by problems such as Navier-Stokes singularity.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/cesasc/2026/yixuan-wang.jpg"
+  },
+  {
+    "program": "cesasc",
+    "year": 2026,
+    "name": "Naomi Lin",
+    "nameZh": "林于又",
+    "level": "Undergraduate",
+    "affiliation": "UCLA",
+    "field": "Psychobiology",
+    "category": "Grace Yu CESASC Scholarship",
+    "bio": "Naomi is a first-year student at UCLA studying Psychobiology. She is an undergraduate researcher in a bioengineering lab, working on high-throughput research using PicoShells. Her work includes antimicrobial susceptibility testing and directed protein evolution.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/cesasc/2026/naomi-lin.jpg"
+  },
+  {
+    "program": "cesasc",
+    "year": 2026,
+    "name": "Szu-An Tsao",
+    "nameZh": "曹斯安",
+    "level": "Ph.D. Candidate",
+    "affiliation": "Electrical and Computer Engineering Department, UCLA",
+    "field": "Electrical and Computer Engineering",
+    "category": "Lois and Henry Chi Memorial Scholarship",
+    "bio": "Szu-An Tsao received his B.S. in Electrical Engineering from National Tsing Hua University and his M.S. in Electrical and Computer Engineering from UCLA. He worked as a product engineer at DiCon Fiberoptics from 2019 to 2021 and is currently a Ph.D. student at UCLA.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/cesasc/2026/szu-an-tsao.jpg"
+  },
+  {
+    "program": "cesasc",
+    "year": 2026,
+    "name": "Xiang Chen",
+    "nameZh": "陈翔",
+    "level": "Ph.D. Candidate",
+    "affiliation": "Biostatistics, UCLA",
+    "field": "Biostatistics",
+    "category": "William (Bill) Chang Memorial Scholarship",
+    "bio": "Xiang Chen earned dual bachelor's degrees from Peking University and a master's degree in biostatistics from Johns Hopkins University. His research focuses on machine learning, Bayesian statistics, and spatiotemporal modeling. He has received multiple academic honors and serves as Vice President of the Peking University Alumni Association of Southern California.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/cesasc/2026/xiang-chen.jpg"
+  },
+  {
+    "program": "cesasc",
+    "year": 2026,
+    "name": "Yuxin Chen",
+    "nameZh": "陈予欣",
+    "alias": "Claire",
+    "level": "Undergraduate",
+    "affiliation": "Mathematics and Computer Science, Caltech",
+    "field": "Mathematics and Computer Science",
+    "category": "Anna and John J. Sie Foundation Scholarship",
+    "bio": "Claire Chen is an undergraduate at Caltech studying mathematics and computer science. Her research focuses on reinforcement learning with applications to large language models and multi-agent systems. She has published at leading AI conferences and is involved in teaching and entrepreneurship.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/cesasc/2026/yuxin-chen.jpg"
+  },
+  {
+    "program": "cesasc",
+    "year": 2026,
+    "name": "Kaiyan Liang",
+    "nameZh": "梁凯彦",
+    "level": "Ph.D. Candidate",
+    "affiliation": "Department of Chemical and Biomolecular Engineering, UCLA",
+    "field": "Chemical and Biomolecular Engineering",
+    "category": "Grace Yu CESASC Scholarship",
+    "bio": "Kaiyan grew up in Zhejiang Province and received his bachelor's degree in Materials Science and Engineering from USTB. His current research integrates electrochemical testing with advanced materials characterization to understand and develop next-generation batteries. Outside of his research, Kaiyan enjoys playing basketball.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/cesasc/2026/kaiyan-liang.jpg"
+  },
+  {
+    "program": "cesasc",
+    "year": 2026,
+    "name": "Chi Zhang",
+    "nameZh": "张弛",
+    "level": "Ph.D. Candidate",
+    "affiliation": "Caltech",
+    "field": "Chemistry",
+    "category": "Lois and Henry Chi Memorial Scholarship",
+    "bio": "He received his bachelor's in Chemistry from University of Science and Technology of China. He serves as the president of Caltech Chinese Association.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/cesasc/2026/chi-zhang.jpg"
+  },
+  {
+    "program": "cesasc",
+    "year": 2026,
+    "name": "Haojie Cao",
+    "nameZh": "曹浩杰",
+    "level": "Ph.D. Candidate",
+    "affiliation": "University of Florida",
+    "field": "Geographic Information Science",
+    "category": "Lois and Henry Chi Memorial Scholarship",
+    "bio": "He received his Master's degree in Geographic Information Science, with a thesis on coastal landscape perceptions using social media data. He currently studies urban ecosystem services and biodiversity using big data and AI.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/cesasc/2026/haojie-cao.jpg"
+  },
+  {
+    "program": "lisa-lu",
+    "year": 2026,
+    "name": "Lillian Ngan",
+    "level": "Ph.D. Candidate",
+    "affiliation": "East Asian Languages and Cultures, USC",
+    "field": "East Asian Languages and Cultures",
+    "bio": "Lillian Ngan is a Ph.D. candidate in East Asian Languages and Cultures at USC. Her research focuses on trans-Asian literary and media cultures, especially in Vietnam. She has published articles, received fellowships, and contributed to teaching and conferences.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/lisa-lu/2026/lillian-ngan.jpg"
+  },
+  {
+    "program": "lisa-lu",
+    "year": 2026,
+    "name": "Xinran Tong",
+    "nameZh": "童歆然",
+    "alias": "Wendy",
+    "level": "M.F.A. Candidate",
+    "affiliation": "Production/Directing-Documentary, UCLA",
+    "field": "Documentary Film",
+    "bio": "She is a Chinese documentary filmmaker and multimedia artist based in Los Angeles and a third-year MFA candidate at UCLA. Her work explores family, memory, gender, and transnational identity, blending documentary storytelling with experimental media. She uses AI and VR to expand documentary forms, with projects including Touch Me, Please! and Still Here, Still There.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/lisa-lu/2026/xinran-tong.jpg"
+  },
+  {
+    "program": "lisa-lu",
+    "year": 2026,
+    "name": "Sarah Yu",
+    "nameZh": "周家宝",
+    "level": "High School",
+    "affiliation": "Taft Charter High School Gifted STEAM Magnet",
+    "field": "Performing Arts",
+    "bio": "She is a ballet dancer, musician, and award-winning poet from Los Angeles. She has trained in ballet for over 14 years and performed in productions such as The Nutcracker, Don Quixote, and La Bayadere. She also composes music, performs piano, and has received awards for her poetry.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/lisa-lu/2026/sarah-yu.jpg"
+  },
+  {
+    "program": "jhj",
+    "year": 2026,
+    "name": "Sarah Zhang",
+    "level": "Researcher",
+    "category": "JHJ Prize in Chemistry",
+    "field": "Structural Bioscience",
+    "bio": "Sarah Zhang is selected for the JHJ Prize in Chemistry for her contributions to molecular and structural bioscience through a study of the sheathed flagellum in Vibrio cholerae. Using cryo-electron microscopy, fluorescence microscopy, and molecular genetics, she revealed near-atomic structures, identified key roles of flagellin proteins, and uncovered mechanisms of filament assembly and rotation, published in Nature Microbiology.",
+    "paper": "Structures of the sheathed flagellum reveal mechanisms of assembly and rotation in Vibrio cholerae",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/jhj/2026/sarah-zhang.jpg"
+  },
+  {
+    "program": "jhj",
+    "year": 2026,
+    "name": "Hao Hu",
+    "level": "Researcher",
+    "category": "JHJ Prize in Physics",
+    "field": "Atmospheric and Urban Climate Science",
+    "bio": "Hao Hu is selected for the JHJ Prize in Physics for his innovative contributions to atmospheric and urban climate science through a rigorous uncertainty-quantification framework. His work integrates modeling and statistical methods to show how urban morphology affects meteorology and heat stress in Southern California, advancing the understanding of urban-atmosphere interactions.",
+    "paper": "Quantifying Urban Morphology-Induced Uncertainty in Urban Meteorology and Heat Stress Simulations in Southern California",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/jhj/2026/hao-hu.jpg"
+  },
+  {
+    "program": "gog",
+    "year": 2026,
+    "name": "Irene Pan",
+    "level": "High School Senior",
+    "field": "Computer Science / Neuroscience",
+    "bio": "Irene is a high school senior working at the intersection of computer science, neuroscience, and social impact. She began her tech journey through Academic Decathlon, becoming her school's first national gold medalist. She has held national leadership roles in FBLA, conducted research at UC Riverside, and was a delegate to the National Youth Science Camp. She aspires to lead a neuro-tech company focused on expanding global healthcare equity.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/gog/2026/irene-pan.jpg"
+  },
+  {
+    "program": "gog",
+    "year": 2026,
+    "name": "Angela Yang",
+    "level": "Undergraduate",
+    "affiliation": "Harvard University",
+    "field": "Computer Science / Psychology",
+    "bio": "Angela is a sophomore at Harvard studying computer science and psychology. She combines her technical and human-centered interests through consulting and AI research on campus. She is also involved in Women in Computer Science and the Chinese Students Association, helping build community. In her free time, she enjoys podcasts, games, and movies with family and friends.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/gog/2026/angela-yang.jpg"
+  },
+  {
+    "program": "gog",
+    "year": 2026,
+    "name": "Cristian Hernandez",
+    "level": "Undergraduate Senior",
+    "field": "Civil Engineering",
+    "bio": "Cristian Hernandez is a senior civil engineering student focused on transportation engineering and traffic operations. He has experience in traffic analysis, roadway design, and data-driven decision making through academic work and research. He led a student team to develop an interchange design in Menifee, California, emphasizing safety and efficiency.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/gog/2026/cristian-hernandez.jpg"
+  },
+  {
+    "program": "gog",
+    "year": 2026,
+    "name": "Junze Zhang",
+    "alias": "Jenny",
+    "level": "Undergraduate",
+    "affiliation": "Caltech",
+    "field": "Electrical Engineering",
+    "bio": "Jenny Zhang is an electrical engineering student at Caltech focusing on autonomy, robotics, and space systems. She has conducted research at NASA's Jet Propulsion Laboratory and in Caltech's Autonomous Robotics and Control Laboratory on learning-based control and multi-agent systems. She is a first author on two research papers and will continue her work on safe reinforcement learning for autonomous systems. Outside of research, she enjoys adventurous experiences such as skydiving and flying a plane.",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/gog/2026/junze-zhang.jpg"
+  },
+  {
+    "program": "steam",
+    "year": 2026,
+    "name": "Jovian Chen",
+    "placement": "First Prize",
+    "category": "Designing Humanity's First Steps on Mars",
+    "essayTitle": "Spearhead Concordia: Creating a Bioregenerative Martian Habitat for Humanity",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/steam/2026/jovian-chen.jpg"
+  },
+  {
+    "program": "steam",
+    "year": 2026,
+    "name": "Jacob Wang",
+    "placement": "Second Prize",
+    "category": "Designing Humanity's First Steps on Mars",
+    "essayTitle": "Sustaining Life on Mars: Design of the Martian Carbon and Oxygen Recycling System (MCORS)",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/steam/2026/jacob-wang.jpg"
+  },
+  {
+    "program": "steam",
+    "year": 2026,
+    "name": "Yiran Gao",
+    "alias": "Ryan",
+    "placement": "Third Prize",
+    "category": "Designing Humanity's First Steps on Mars",
+    "essayTitle": "Red Planet, New Responsibility: Shaping Humanity's First Ethical Society on Mars",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/steam/2026/yiran-gao.jpg"
+  },
+  {
+    "program": "steam",
+    "year": 2026,
+    "name": "Kyle Watanabe",
+    "placement": "Honorable Mention",
+    "category": "Designing Humanity's First Steps on Mars",
+    "essayTitle": "Designing Humanity's First Steps on Mars",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/steam/2026/kyle-watanabe.jpg"
+  },
+  {
+    "program": "steam",
+    "year": 2026,
+    "name": "Jessica Liu",
+    "placement": "Participant Recognition",
+    "category": "Designing Humanity's First Steps on Mars",
+    "essayTitle": "Designing Humanity's First Steps on Mars",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/steam/2026/jessica-liu.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Eric Chang",
+    "placement": "1st Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "AI Lifeguarding: AI Vision Drowning Detection System",
+    "team": [
+      "Eric Chang",
+      "Derek Hu",
+      "Charlotte Minji Cho",
+      "Kathy Chen",
+      "Anthony Zhou"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/eric-chang.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Derek Hu",
+    "placement": "1st Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "AI Lifeguarding: AI Vision Drowning Detection System",
+    "team": [
+      "Eric Chang",
+      "Derek Hu",
+      "Charlotte Minji Cho",
+      "Kathy Chen",
+      "Anthony Zhou"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/derek-hu.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Charlotte Minji Cho",
+    "placement": "1st Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "AI Lifeguarding: AI Vision Drowning Detection System",
+    "team": [
+      "Eric Chang",
+      "Derek Hu",
+      "Charlotte Minji Cho",
+      "Kathy Chen",
+      "Anthony Zhou"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/charlotte-minji-cho.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Kathy Chen",
+    "placement": "1st Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "AI Lifeguarding: AI Vision Drowning Detection System",
+    "team": [
+      "Eric Chang",
+      "Derek Hu",
+      "Charlotte Minji Cho",
+      "Kathy Chen",
+      "Anthony Zhou"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/kathy-chen.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Anthony Zhou",
+    "placement": "1st Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "AI Lifeguarding: AI Vision Drowning Detection System",
+    "team": [
+      "Eric Chang",
+      "Derek Hu",
+      "Charlotte Minji Cho",
+      "Kathy Chen",
+      "Anthony Zhou"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/anthony-zhou.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Melanie Mar",
+    "placement": "2nd Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "ProActive Fall: An AI-Powered Fall Risk Assessment System",
+    "team": [
+      "Melanie Mar",
+      "Shiloh Shin",
+      "Eliana Shin"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/melanie-mar.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Shiloh Shin",
+    "placement": "2nd Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "ProActive Fall: An AI-Powered Fall Risk Assessment System",
+    "team": [
+      "Melanie Mar",
+      "Shiloh Shin",
+      "Eliana Shin"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/shiloh-shin.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Eliana Shin",
+    "placement": "2nd Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "ProActive Fall: An AI-Powered Fall Risk Assessment System",
+    "team": [
+      "Melanie Mar",
+      "Shiloh Shin",
+      "Eliana Shin"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/eliana-shin.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Shawn Zhu",
+    "placement": "3rd Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "FLAMMAI",
+    "team": [
+      "Shawn Zhu",
+      "Stanley Zhu",
+      "Preston Talgat"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/shawn-zhu.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Stanley Zhu",
+    "placement": "3rd Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "FLAMMAI",
+    "team": [
+      "Shawn Zhu",
+      "Stanley Zhu",
+      "Preston Talgat"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/stanley-zhu.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Preston Talgat",
+    "placement": "3rd Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "FLAMMAI",
+    "team": [
+      "Shawn Zhu",
+      "Stanley Zhu",
+      "Preston Talgat"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/preston-talgat.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Alan Liu",
+    "placement": "4th Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "AI-Powered Graffiti Detection Using Dash Cams and YOLOv8",
+    "team": [
+      "Alan Liu",
+      "Stanley Qiu",
+      "Austin Ye",
+      "Brendan Chew"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/alan-liu.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Stanley Qiu",
+    "placement": "4th Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "AI-Powered Graffiti Detection Using Dash Cams and YOLOv8",
+    "team": [
+      "Alan Liu",
+      "Stanley Qiu",
+      "Austin Ye",
+      "Brendan Chew"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/stanley-qiu.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Austin Ye",
+    "placement": "4th Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "AI-Powered Graffiti Detection Using Dash Cams and YOLOv8",
+    "team": [
+      "Alan Liu",
+      "Stanley Qiu",
+      "Austin Ye",
+      "Brendan Chew"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/austin-ye.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Brendan Chew",
+    "placement": "4th Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "AI-Powered Graffiti Detection Using Dash Cams and YOLOv8",
+    "team": [
+      "Alan Liu",
+      "Stanley Qiu",
+      "Austin Ye",
+      "Brendan Chew"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/brendan-chew.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Sayan Ganzorig",
+    "placement": "5th Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "AI Legal Navigator: Using Artificial Intelligence to Simplify Immigration Law and Improve Access to Legal Information",
+    "team": [
+      "Sayan Ganzorig",
+      "Indra Uuganbayar"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/sayan-ganzorig.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Indra Uuganbayar",
+    "placement": "5th Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "AI Legal Navigator: Using Artificial Intelligence to Simplify Immigration Law and Improve Access to Legal Information",
+    "team": [
+      "Sayan Ganzorig",
+      "Indra Uuganbayar"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/indra-uuganbayar.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Felicity Chu",
+    "placement": "6th Place",
+    "category": "High School Track I (Proposal)",
+    "essayTitle": "AI-Based Optimization of Emergency AED Placement Across a City",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/felicity-chu.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Hancheng Wang",
+    "placement": "1st Place",
+    "category": "High School Track II (Technical/Implementation)",
+    "essayTitle": "SkinGuard: Dermal Monitoring for Eczema",
+    "team": [
+      "Hancheng Wang",
+      "Xiaoran Han"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/hancheng-wang.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Xiaoran Han",
+    "placement": "1st Place",
+    "category": "High School Track II (Technical/Implementation)",
+    "essayTitle": "SkinGuard: Dermal Monitoring for Eczema",
+    "team": [
+      "Hancheng Wang",
+      "Xiaoran Han"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/xiaoran-han.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "David Liu",
+    "placement": "2nd Place",
+    "category": "High School Track II (Technical/Implementation)",
+    "essayTitle": "Keep It Fresh",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/david-liu.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Audrey Zhou",
+    "placement": "3rd Place",
+    "category": "High School Track II (Technical/Implementation)",
+    "essayTitle": "Beyond Entertainment: Evaluating AI's Effectiveness in Recomposing Music for Simulated ADHD Cognitive Profiles",
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/audrey-zhou.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Edward Xiong",
+    "placement": "4th Place",
+    "category": "High School Track II (Technical/Implementation)",
+    "essayTitle": "StudentOS: The Operating System for the High School Journey",
+    "team": [
+      "Edward Xiong",
+      "Carol Yan",
+      "Abby Yan"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/edward-xiong.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Carol Yan",
+    "placement": "4th Place",
+    "category": "High School Track II (Technical/Implementation)",
+    "essayTitle": "StudentOS: The Operating System for the High School Journey",
+    "team": [
+      "Edward Xiong",
+      "Carol Yan",
+      "Abby Yan"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/carol-yan.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Abby Yan",
+    "placement": "4th Place",
+    "category": "High School Track II (Technical/Implementation)",
+    "essayTitle": "StudentOS: The Operating System for the High School Journey",
+    "team": [
+      "Edward Xiong",
+      "Carol Yan",
+      "Abby Yan"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/abby-yan.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Andy Wang",
+    "placement": "5th Place",
+    "category": "High School Track II (Technical/Implementation)",
+    "essayTitle": "Congressional Award Tracker",
+    "team": [
+      "Andy Wang",
+      "Raina Ji"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/andy-wang.jpg"
+  },
+  {
+    "program": "ai-challenge",
+    "year": 2026,
+    "name": "Raina Ji",
+    "placement": "5th Place",
+    "category": "High School Track II (Technical/Implementation)",
+    "essayTitle": "Congressional Award Tracker",
+    "team": [
+      "Andy Wang",
+      "Raina Ji"
+    ],
+    "source": "CESASC_2026_Journal_v4.pdf",
+    "portraitUrl": "/portraits/ai-challenge/2026/raina-ji.jpg"
+  }
+]

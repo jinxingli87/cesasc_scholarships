@@ -1,0 +1,128 @@
+[
+  {
+    "program": "cesasc",
+    "name": "Associate Dean",
+    "role": "and Professor Assistant researcher in space",
+    "years": [
+      2022
+    ],
+    "id": "cesasc-associate-dean",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Dongmei Huang",
+    "years": [
+      2022
+    ],
+    "id": "cesasc-dongmei-huang",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Kangshi Wang",
+    "role": "Ph.D.",
+    "years": [
+      2022
+    ],
+    "id": "cesasc-kangshi-wang",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Xudong Jia",
+    "role": "Ph.D., P.E. Jinxing Li, Ph.D.",
+    "years": [
+      2022
+    ],
+    "id": "cesasc-xudong-jia",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Yu Gu",
+    "role": "Ph.D. (Chair) John Chou, Ph.D.",
+    "years": [
+      2022
+    ],
+    "id": "cesasc-yu-gu",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "name": "Associate Director",
+    "role": "of Operations Doctor of Financial Ethics",
+    "years": [
+      2022
+    ],
+    "id": "steam-associate-director",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "name": "Chengxing Zhai",
+    "years": [
+      2022
+    ],
+    "id": "steam-chengxing-zhai",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "name": "Jinxing Li",
+    "role": "Ph.D.",
+    "years": [
+      2022
+    ],
+    "id": "steam-jinxing-li",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "name": "Jonathan H. Jiang",
+    "years": [
+      2022
+    ],
+    "id": "steam-jonathan-h-jiang",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "name": "Liping Yan",
+    "role": "Ph.D.",
+    "years": [
+      2022
+    ],
+    "id": "steam-liping-yan",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "name": "Principal Scientist Assistant",
+    "role": "researcher in space",
+    "years": [
+      2022
+    ],
+    "id": "steam-principal-scientist-assistant",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "name": "Ying Zhan",
+    "role": "Ph.D.",
+    "years": [
+      2022
+    ],
+    "id": "steam-ying-zhan",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "name": "Yu Gu",
+    "years": [
+      2022
+    ],
+    "id": "steam-yu-gu",
+    "needsReview": true
+  }
+]

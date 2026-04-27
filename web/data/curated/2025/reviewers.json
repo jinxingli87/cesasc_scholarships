@@ -1,0 +1,49 @@
+[
+  {
+    "program": "steam",
+    "name": "Chengxin Zhai",
+    "years": [
+      2025
+    ],
+    "id": "steam-chengxin-zhai",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "name": "Chenxi Guo",
+    "years": [
+      2025
+    ],
+    "id": "steam-chenxi-guo",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "name": "Jonathan H. Jiang",
+    "years": [
+      2025
+    ],
+    "id": "steam-jonathan-h-jiang",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "name": "Nancy Huang",
+    "role": "M.S.",
+    "years": [
+      2025
+    ],
+    "id": "steam-nancy-huang",
+    "needsReview": true
+  },
+  {
+    "program": "steam",
+    "name": "Ying Zhan",
+    "role": "Ph.D.",
+    "years": [
+      2025
+    ],
+    "id": "steam-ying-zhan",
+    "needsReview": true
+  }
+]

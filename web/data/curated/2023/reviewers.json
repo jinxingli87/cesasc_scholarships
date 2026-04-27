@@ -1,0 +1,51 @@
+[
+  {
+    "program": "cesasc",
+    "name": "Associate Dean",
+    "role": "and Professor Assistant researcher in space",
+    "years": [
+      2023
+    ],
+    "id": "cesasc-associate-dean",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Dongmei Huang",
+    "years": [
+      2023
+    ],
+    "id": "cesasc-dongmei-huang",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Kenny Wang",
+    "role": "Ph.D.",
+    "years": [
+      2023
+    ],
+    "id": "cesasc-kenny-wang",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Xudong Jia",
+    "role": "Ph.D., P.E. Jinxing Li, Ph.D.",
+    "years": [
+      2023
+    ],
+    "id": "cesasc-xudong-jia",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Yu Gu",
+    "role": "Ph.D. (Chair) John Chou, Ph.D.",
+    "years": [
+      2023
+    ],
+    "id": "cesasc-yu-gu",
+    "needsReview": true
+  }
+]

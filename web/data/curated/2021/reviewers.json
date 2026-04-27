@@ -1,0 +1,61 @@
+[
+  {
+    "program": "cesasc",
+    "name": "Associate Dean",
+    "role": "and Professor Assistant researcher in space",
+    "years": [
+      2021
+    ],
+    "id": "cesasc-associate-dean",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Dongmei Huang",
+    "years": [
+      2021
+    ],
+    "id": "cesasc-dongmei-huang",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Kenny Wang",
+    "role": "Ph.D.",
+    "years": [
+      2021
+    ],
+    "id": "cesasc-kenny-wang",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Ming C. Lin",
+    "role": "obtained her B.S., M.S., and Ph.D. in Electrical Engineering and Computer",
+    "years": [
+      2021
+    ],
+    "id": "cesasc-ming-c-lin",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Xudong Jia",
+    "role": "Ph.D., P.E. Jinxing Li, Ph.D.",
+    "years": [
+      2021
+    ],
+    "id": "cesasc-xudong-jia",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "name": "Yu Gu",
+    "role": "Ph.D. (Chair) John Chou, Ph.D.",
+    "years": [
+      2021
+    ],
+    "id": "cesasc-yu-gu",
+    "needsReview": true
+  }
+]

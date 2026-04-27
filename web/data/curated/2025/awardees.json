@@ -1,0 +1,147 @@
+[
+  {
+    "program": "cesasc",
+    "year": 2025,
+    "name": "Bo Liu",
+    "nameZh": "劉博",
+    "level": "Ph.D. Candidate",
+    "affiliation": "Chemical and Biomolecular Engineering, UCLA",
+    "bio": "Bo specializes in high-performance lithium metal and zinc-ion battery systems. She earned her B.E. from Huazhong University of Science and",
+    "source": "CESASC_2025_Journal_Final_4.19.pdf",
+    "id": "cesasc-2025-bo-liu",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2025,
+    "name": "Christopher Yeh",
+    "nameZh": "葉宗然",
+    "level": "Ph.D. Candidate",
+    "affiliation": "Computing and Mathematical Science Department, Caltech",
+    "bio": "His research focus is on the problem of co-designing uncertainty quantification methods with decision-making algorithms, especially with applications in sustainability and energy systems. He grew up in Southern",
+    "source": "CESASC_2025_Journal_Final_4.19.pdf",
+    "id": "cesasc-2025-christopher-yeh",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2025,
+    "name": "Ethan Liu",
+    "level": "Undergraduate Student",
+    "affiliation": "Mechanical Engineering and Mathematics, Pennsylvania State University",
+    "bio": "Ethan joined Caltech/JPL as a student researcher and contributed to a study on Dirac's large number hypothesis. He led a team of students for the MathWorks Math Modeling Competition. 63rd P a g e | 27 CESASC Anniversary Journal",
+    "source": "CESASC_2025_Journal_Final_4.19.pdf",
+    "id": "cesasc-2025-ethan-liu",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2025,
+    "name": "Hong Han",
+    "nameZh": "韓弘",
+    "level": "Ph.D. Candidate",
+    "affiliation": "Department of Medical Engineering, Caltech",
+    "bio": "She received her B.S. degree in Chemical Biology and M.S. degree in Electronic Science and Technology from Nankai University in 2021. Her research focuses on medical micro/nanorobotics, and her achievements led to publications in journals such as Science, Science Robotics, Science Advances, PNAS, etc.",
+    "source": "CESASC_2025_Journal_Final_4.19.pdf",
+    "id": "cesasc-2025-hong-han",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2025,
+    "name": "Katelyn Zhou",
+    "level": "Undergraduate Student",
+    "affiliation": "Mathematics and History, Wellesley College",
+    "source": "CESASC_2025_Journal_Final_4.19.pdf",
+    "id": "cesasc-2025-katelyn-zhouzhou-yu-lan",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2025,
+    "name": "Ruth Alexandria Liu",
+    "nameZh": "劉韻美",
+    "level": "Undergraduate Student",
+    "affiliation": "Mathematics and Computer Science, UCSD",
+    "bio": "Despite experiencing personal family tragedies, Ruth consistently maintained strong academic performance. As a key member of FRC Robotics Team 1967, she played a significant role in developing innovative robotics designs. 63rd P a g e | 28 CESASC Anniversary Journal",
+    "source": "CESASC_2025_Journal_Final_4.19.pdf",
+    "id": "cesasc-2025-ruth-alexandria-liu",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2025,
+    "name": "Sue Yuan",
+    "level": "Undergraduate Student",
+    "affiliation": "Anthropology & Economics, University of Southern California (USC)",
+    "bio": "She is currently studying anthropology and economics at USC, previously attended the University of Notre Dame under the same major, where she research role in International Relations and Sino-US relations with Professor Eisenman. She is involved in various leadership positions on campus including working for campaigning for a female-led biotech startup focusing on repatenting non-hormonal birth control in the US.",
+    "source": "CESASC_2025_Journal_Final_4.19.pdf",
+    "id": "cesasc-2025-sue-yuan",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2025,
+    "name": "Ting-Yu Lu",
+    "nameZh": "盧廷瑜",
+    "level": "Ph.D. Candidate",
+    "affiliation": "University of California, San Diego - Jacobs School of Engineering",
+    "bio": "(Materials Science and Engineering) He received his bachelor's and master's degrees in biomedical engineering from National Tsing Hua University. His research experience includes biomaterials, drug delivery, and tissue engineering. Currently, his work focuses on developing a scalable bioprinted liver tissue model using induced pluripotent stem cells (iPSCs) as a platform for drug screening, with the goal of improving in vitro disease modeling and advancing personalized medicine.",
+    "source": "CESASC_2025_Journal_Final_4.19.pdf",
+    "id": "cesasc-2025-ting-yu-lu",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2025,
+    "name": "Wenzheng Heng",
+    "nameZh": "衡文正",
+    "level": "Ph.D. candidate",
+    "affiliation": "Department of Medical Engineering, Caltech",
+    "bio": "Dr. Heng Wenzheng earned his bachelor's in mechatronic engineering from",
+    "source": "CESASC_2025_Journal_Final_4.19.pdf",
+    "id": "cesasc-2025-wenzheng-heng",
+    "needsReview": true
+  },
+  {
+    "program": "cesasc",
+    "year": 2025,
+    "name": "Zhuonan Hao",
+    "level": "Ph.D. Candidate",
+    "source": "CESASC_2025_Journal_Final_4.19.pdf",
+    "id": "cesasc-2025-zhuonan-hao",
+    "needsReview": true
+  },
+  {
+    "program": "lisa-lu",
+    "year": 2025,
+    "name": "Chunyan Zhang",
+    "nameZh": "張春燕",
+    "alias": "Zoe",
+    "level": "Master of Arts",
+    "affiliation": "East Asian Area Studies, University of Southern California",
+    "bio": "She graduated from the University of Rochester with double degrees in Anthropology and Studio Arts. Zoe's research focuses on how ordinary people experience state effects through their personal bodies and minds. Subfields that she has worked with include critical tourism studies, the revival of popular religions and folklore performances in China and Japan, and state management of cultural heritages. Her interdisciplinary practice enables her to express her sociocultural imagination through academic papers, photographs, documentaries, sculptures, and installation arts.",
+    "source": "extracted/2025/lisa-lu-awardees.txt",
+    "needsReview": true
+  },
+  {
+    "program": "lisa-lu",
+    "year": 2025,
+    "name": "Jiaqi Liu",
+    "level": "M.F.A.",
+    "affiliation": "School of the Art Institute of Chicago",
+    "bio": "Jiaqi Liu is a concept-driven, project-based artist. Her works have been showcased internationally, including at the Metropolitan Museum of Arts (US), Brooklyn Bridge Park (US), AMC Empire Theatre (US), Microscope Gallery (US), Czong Institute for Contemporary Art (KR), Jupiter Art Museum (CN), Galerie KUB (DE), and on large public screens in Denver (US), Kalamata (GR), and Rethymno (GR). Previously, she received a Dual-MS in Computer and Information Science from Cornell University and a BFA from NYU Tisch School of the Arts.",
+    "source": "extracted/2025/lisa-lu-awardees.txt",
+    "needsReview": true
+  },
+  {
+    "program": "lisa-lu",
+    "year": 2025,
+    "name": "Marcus Quinn",
+    "level": "Senior",
+    "affiliation": "Tisch School of the Arts, New York University",
+    "bio": "Marcus is a French-American and award-winning filmmaker from Paris. He's a senior at New York University Tisch School of the Arts, majoring in film & television. His films have screened at the Yale Student Film Festival, New York Shorts International Film Festival, and NYU's New Visions and Voices Film Festival. As the writer, director, and editor of The Lion of Teranga, coupled with his diverse background and passion for sports, he's committed to telling a wholly authentic story about the intersection between friendship, sports, and abuse.",
+    "source": "extracted/2025/lisa-lu-awardees.txt",
+    "needsReview": true
+  }
+]
