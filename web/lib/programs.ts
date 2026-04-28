@@ -72,7 +72,7 @@ export const PROGRAMS: Program[] = [
   {
     key: "jhj",
     slug: "jhj",
-    name: "JHJ Prize",
+    name: "Jonathan H. Jiang Prize",
     tagline: "Spotlighting young talents in fundamental science.",
     award: "$1,500 × 2",
     since: 2021,
@@ -87,7 +87,7 @@ export const PROGRAMS: Program[] = [
   {
     key: "gog",
     slug: "gog",
-    name: "GOG Scholarship",
+    name: "Ying Zhan GOG\u00A0Scholarship",
     tagline: "Grit • Optimism • Gratitude — new in 2026.",
     award: "$3,000",
     since: 2026,
