@@ -89,7 +89,7 @@ export const PROGRAMS: Program[] = [
     slug: "gog",
     name: "Ying Zhan GOG Scholarship",
     tagline: "Grit • Optimism • Gratitude — new in 2026.",
-    award: "$3,000",
+    award: "$3,000 x 2",
     since: 2026,
     blurb:
       "Endowed by Ying Zhan. Recognizes high school and undergraduate students whose lives embody grit, optimism, and gratitude.",
