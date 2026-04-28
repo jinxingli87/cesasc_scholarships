@@ -87,7 +87,7 @@ export const PROGRAMS: Program[] = [
   {
     key: "gog",
     slug: "gog",
-    name: "Ying Zhan GOG\u00A0Scholarship",
+    name: "Ying Zhan GOG Scholarship",
     tagline: "Grit • Optimism • Gratitude — new in 2026.",
     award: "$3,000",
     since: 2026,
