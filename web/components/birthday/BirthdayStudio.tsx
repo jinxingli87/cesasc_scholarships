@@ -125,7 +125,46 @@ export function BirthdayStudio({ initialCards }: { initialCards: PublicCard[] })
 
   return (
     <>
-      <section className="mx-auto w-full max-w-3xl px-5 sm:px-6">
+      <section className="container-page" aria-labelledby="wall-heading">
+        <div className="mb-8 text-center">
+          <p className="text-[11.5px] font-semibold uppercase tracking-[0.22em] text-crimson-700">
+            The card wall
+          </p>
+          <h2
+            id="wall-heading"
+            className="mt-2 font-serif text-3xl font-semibold tracking-tight text-ink-900"
+          >
+            Wishes for Ying
+          </h2>
+          {cards.length > 0 && (
+            <p className="mt-2 text-sm text-ink-500">
+              {cards.length} {cards.length === 1 ? "card" : "cards"} so far
+            </p>
+          )}
+        </div>
+        <CardGallery
+          cards={cards}
+          ownedIds={ownedIds}
+          deletingId={deletingId}
+          onDelete={handleDelete}
+        />
+      </section>
+
+      <section
+        className="mx-auto mt-20 w-full max-w-3xl px-5 sm:px-6"
+        aria-labelledby="composer-heading"
+      >
+        <div className="mb-8 text-center">
+          <p className="text-[11.5px] font-semibold uppercase tracking-[0.22em] text-crimson-700">
+            Your card
+          </p>
+          <h2
+            id="composer-heading"
+            className="mt-2 font-serif text-3xl font-semibold tracking-tight text-ink-900"
+          >
+            Paint a wish for Ying
+          </h2>
+        </div>
         <CardComposer
           ref={textareaRef}
           greeting={greeting}
@@ -154,31 +193,6 @@ export function BirthdayStudio({ initialCards }: { initialCards: PublicCard[] })
             </div>
           )}
         </div>
-      </section>
-
-      <section className="container-page mt-20" aria-labelledby="wall-heading">
-        <div className="mb-8 text-center">
-          <p className="text-[11.5px] font-semibold uppercase tracking-[0.22em] text-crimson-700">
-            The card wall
-          </p>
-          <h2
-            id="wall-heading"
-            className="mt-2 font-serif text-3xl font-semibold tracking-tight text-ink-900"
-          >
-            Wishes for Ying
-          </h2>
-          {cards.length > 0 && (
-            <p className="mt-2 text-sm text-ink-500">
-              {cards.length} {cards.length === 1 ? "card" : "cards"} so far
-            </p>
-          )}
-        </div>
-        <CardGallery
-          cards={cards}
-          ownedIds={ownedIds}
-          deletingId={deletingId}
-          onDelete={handleDelete}
-        />
       </section>
     </>
   );

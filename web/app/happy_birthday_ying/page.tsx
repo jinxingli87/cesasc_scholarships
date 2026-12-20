@@ -44,11 +44,6 @@ export default async function HappyBirthdayYingPage() {
         <h1 className="mt-4 text-balance font-serif text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl lg:text-6xl">
           Happy Birthday, Ms.&nbsp;Ying&nbsp;Zhan
         </h1>
-        <p className="mx-auto mt-5 max-w-xl text-pretty text-base leading-relaxed text-ink-700 sm:text-lg">
-          Thank you for the Ying Zhan GOG Scholarship and for championing grit, optimism, and
-          gratitude. Write a few words below, and they&rsquo;ll be painted onto a pen-and-watercolor
-          birthday card for her.
-        </p>
       </header>
 
       <div className="relative">

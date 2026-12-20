@@ -56,7 +56,7 @@ export async function generateCardImage(
       body: JSON.stringify({
         model: IMAGE_MODEL,
         prompt,
-        resolution: "1K",
+        resolution: "2K",
         aspect_ratio: aspectRatio,
         output_format: "jpeg",
         response_format: "b64_json",
