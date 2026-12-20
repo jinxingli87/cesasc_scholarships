@@ -42,7 +42,7 @@ export async function POST(request: Request) {
   if (!greeting) {
     return errorResponse(
       400,
-      `Please write a short greeting (up to ${MAX_GREETING_CHARS} characters).`,
+      `Please write a greeting (up to ${MAX_GREETING_CHARS} characters).`,
     );
   }
   const aspectRatio = isAspectRatio(body.aspectRatio) ? body.aspectRatio : DEFAULT_ASPECT_RATIO;

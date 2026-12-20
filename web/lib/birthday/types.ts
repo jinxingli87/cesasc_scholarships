@@ -13,7 +13,7 @@ export const ASPECT_RATIO_LABELS: Record<AspectRatio, string> = {
   "9:16": "Phone",
 };
 
-export const MAX_GREETING_CHARS = 200;
+export const MAX_GREETING_CHARS = 1000;
 
 export function isAspectRatio(value: unknown): value is AspectRatio {
   return typeof value === "string" && (ASPECT_RATIOS as readonly string[]).includes(value);
