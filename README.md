@@ -39,7 +39,9 @@ scholarship_v2/
 ## Tech stack
 
 - **Next.js 14 (App Router)** + **TypeScript** for the website. Every page is
-  statically rendered at build time.
+  statically rendered at build time, except the unlisted
+  [`/happy_birthday_ying`](#happy-birthday-ying-page) page, which uses
+  serverless functions, OpenRouter, and Vercel Blob.
 - **Tailwind CSS** with a custom `ink / crimson / gold` palette and the
   Inter + Fraunces font pairing for a magazine-style feel.
 - **JSON-on-disk** as the data store. With ~20–40 awardees per cycle and one
@@ -60,7 +62,8 @@ npm run dev
 
 There are no required env vars for development. Optionally set
 `NEXT_PUBLIC_SITE_URL` (see `web/.env.example`) so `sitemap.xml` and
-`robots.txt` link to the right hostname in production.
+`robots.txt` link to the right hostname in production. The birthday page
+needs its own env vars; see [Happy Birthday Ying page](#happy-birthday-ying-page).
 
 ## Programs (slug order matches the navigation)
 
@@ -175,6 +178,45 @@ mismatches are logged to stderr but don't abort the merge.
 
 That's it — no migrations, no seeds, no environment variables to rotate.
 
+## Happy Birthday Ying page
+
+`/happy_birthday_ying` is an unlisted page made for Ms. Ying Zhan's birthday
+(December 22, 2026). Visitors write a greeting, pick a card shape, and get a
+pen-and-watercolor birthday card painted by Seedream 5.0 Flash
+(`bytedance-seed/seedream-5-0-flash` via OpenRouter, 1K, default 2:1). All cards
+appear on a shared wall. There is no login: the browser that made a card keeps
+a secret delete token in `localStorage`.
+
+- **Not linked anywhere.** It isn't in the navbar, footer, home page, or
+  `sitemap.ts`, and it sets `noindex`. Don't add it to `robots.ts` either
+  (that file is public). The page renders outside the `app/(site)/` route
+  group, so it has no navbar or footer.
+- **Code:** `app/happy_birthday_ying/`, `app/api/happy_birthday_ying/`,
+  `components/birthday/`, `lib/birthday/` (the prompt is in
+  `lib/birthday/prompt.ts`).
+- **Storage:** Vercel Blob store `cesasc-birthday-cards` (public), under the
+  `happy_birthday_ying/` prefix: `images/` (JPEGs), `meta/` (one JSON per
+  card), and `log/` (one marker per generation, never deleted).
+- **Env vars** (Vercel Production + Preview, and `web/.env.local` locally):
+  `OPENROUTER_API_KEY`, `BLOB_READ_WRITE_TOKEN` (set by the Blob store
+  connection), and optionally `BIRTHDAY_ADMIN_TOKEN`.
+- **Cost limits:** at most 400 paid generations in total and 60 per hour
+  (`app/api/happy_birthday_ying/cards/route.ts`), each $0.018. Deleted cards
+  still count. Each browser can keep up to 5 cards.
+
+Delete any card as an organizer (for example, an inappropriate one):
+
+```bash
+curl -X DELETE https://scholarship.cesasc.org/api/happy_birthday_ying/cards/<card-id> \
+  -H "x-delete-token: $BIRTHDAY_ADMIN_TOKEN"
+```
+
+Card IDs are listed at `GET /api/happy_birthday_ying/cards`. You can also
+delete the card's files from the Blob store in the Vercel dashboard.
+
+To take the page down, delete the four code folders above and, if you don't
+want to keep the cards, the `happy_birthday_ying/` prefix in the Blob store.
+
 ## Production build
 
 ```bash
@@ -183,8 +225,8 @@ npm run build       # static export of every page
 npm start           # serve the build locally
 ```
 
-The site is fully static-renderable — every page is a Next.js SSG route — so
-it deploys cleanly on Vercel, Netlify, or any static host fronted by a CDN.
+Apart from the birthday page, every page is a Next.js SSG route. The birthday
+page needs serverless functions and Vercel Blob, so the site deploys on Vercel.
 
 ### Deploy on Vercel
 

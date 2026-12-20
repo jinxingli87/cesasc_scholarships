@@ -31,3 +31,4 @@ extracted/
 # Heavy source assets (kept locally only; not tracked in git)
 data/journals/
 data/imgs/
+data/ying_samples/
