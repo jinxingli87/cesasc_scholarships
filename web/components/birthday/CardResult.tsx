@@ -35,7 +35,7 @@ export function CardResult({
         />
       </div>
       <div className="mt-4 flex flex-wrap items-center justify-between gap-3 px-1 pb-1">
-        <p className="text-sm text-ink-600">Your card is on the wall below.</p>
+        <p className="text-sm text-ink-600">Your card is on the wall above.</p>
         <div className="flex flex-wrap gap-2">
           <a
             href={`${card.imageUrl}?download=1`}
