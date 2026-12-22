@@ -94,7 +94,7 @@ export const CardComposer = forwardRef<
         className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-ink-900 px-6 py-3.5 text-sm font-medium text-white shadow-soft transition-colors hover:bg-ink-800 disabled:cursor-not-allowed disabled:bg-ink-300 sm:w-auto"
       >
         <Brush size={16} aria-hidden />
-        {busy ? "Painting…" : "Paint my card"}
+        {busy ? "Painting…" : "Generate my card"}
       </button>
     </form>
   );
