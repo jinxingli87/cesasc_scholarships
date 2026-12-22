@@ -1,8 +1,12 @@
 import { MAX_GREETING_CHARS, charCount } from "@/lib/birthday/types";
 
 const GREETING_PLACEHOLDER = "{user_greetings}";
-const NO_HUMAN_PLACEHOLDER = "{no_human}";
-const NO_HUMAN_CHANCE = 0.5;
+const FIGURE_PLACEHOLDER = "{figure}";
+const HUMAN_CHANCE = 0.5;
+// The model rarely draws a person unless asked, so the "human" case must say so explicitly.
+const WITH_HUMAN =
+  "Include one small, graceful human figure, such as a lady reading, walking, or gazing into the distance, drawn in the same delicate ink-and-watercolor style. ";
+const WITHOUT_HUMAN = "No human image. ";
 
 export const PROMPT_TEMPLATE = `Create a poetic pen-and-watercolor birthday card.
 
@@ -23,7 +27,7 @@ Create a quiet, contemplative, emotionally resonant atmosphere. Convey emotion t
 
 Keep approximately 50% of the canvas remaining visually empty or very lightly painted, leaving room for the lettering.
 
-${NO_HUMAN_PLACEHOLDER}No photorealism, no 3D effects, no saturated colors, no heavy outlines. No center fold, no crease, no seam, no vertical dividing line`;
+${FIGURE_PLACEHOLDER}No photorealism, no 3D effects, no saturated colors, no heavy outlines. No center fold, no crease, no seam, no vertical dividing line`;
 
 /**
  * Cleans user input before it goes into the prompt. Returns null when the
@@ -51,9 +55,9 @@ export function sanitizeGreeting(input: unknown): string | null {
 }
 
 export function buildPrompt(greeting: string): string {
-  const noHuman = Math.random() < NO_HUMAN_CHANCE ? "No human image. " : "";
-  // Filled before the greeting so a greeting containing "{no_human}" is left as typed.
-  return PROMPT_TEMPLATE.replace(NO_HUMAN_PLACEHOLDER, noHuman).replace(
+  const figure = Math.random() < HUMAN_CHANCE ? WITH_HUMAN : WITHOUT_HUMAN;
+  // Filled before the greeting so a greeting containing "{figure}" is left as typed.
+  return PROMPT_TEMPLATE.replace(FIGURE_PLACEHOLDER, figure).replace(
     GREETING_PLACEHOLDER,
     () => greeting,
   );
