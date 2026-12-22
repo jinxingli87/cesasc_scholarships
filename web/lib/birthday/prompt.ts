@@ -5,7 +5,7 @@ const FIGURE_PLACEHOLDER = "{figure}";
 const HUMAN_CHANCE = 0.5;
 // The model rarely draws a person unless asked, so the "human" case must say so explicitly.
 const WITH_HUMAN =
-  "Include one small, graceful human figure, such as a lady reading, walking, or gazing into the distance, drawn in the same delicate ink-and-watercolor style. ";
+  "Include one graceful lady. ";
 const WITHOUT_HUMAN = "No human image. ";
 
 export const PROMPT_TEMPLATE = `Create a poetic pen-and-watercolor birthday card.
